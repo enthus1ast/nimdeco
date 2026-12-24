@@ -1,0 +1,6 @@
+# build artefacts
+/nimdeco
+/nimdeco-t
+*.o
+nimcache/
+tests/nimcache/

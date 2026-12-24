@@ -1,0 +1,3186 @@
+{
+ "access_control_apply_list": {
+  "__error__": "business error 12 (opcode 0x4406)"
+ },
+ "access_control_mode": {
+  "__error__": "business error 12 (opcode 0x4401)"
+ },
+ "access_control_white_list": {
+  "__error__": "business error 12 (opcode 0x4403)"
+ },
+ "app_block_list": {
+  "__error__": "business error 12 (opcode 0x428b)"
+ },
+ "auto_update": {
+  "__error__": "business error 12 (opcode 0x427e)"
+ },
+ "beamforming": {
+  "enable": true
+ },
+ "blocked_list": {
+  "client_list": [
+   {
+    "client_type": "iot_device",
+    "mac": "02-00-00-20-59-C1",
+    "name": "Y2xpZW50LTE="
+   },
+   {
+    "client_type": "iot_device",
+    "mac": "02-00-00-E2-17-21",
+    "name": "Y2xpZW50LTI="
+   }
+  ],
+  "max_count": 128
+ },
+ "blocked_period": {
+  "__error__": "business error 12 (opcode 0x43c4)"
+ },
+ "cameras": {
+  "__error__": "business error 12 (opcode 0x43be)"
+ },
+ "client_isolation": {
+  "__error__": "business error 12 (opcode 0x4302)"
+ },
+ "client_list": {
+  "client_list": [
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-20-D3-CD",
+    "name": "Y2xpZW50LTM=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-33-B4-EF",
+    "name": "Y2xpZW50LTQ=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_mesh": true,
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "10.0.68.57",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "linked_device_info": {
+     "connection_type": [
+      "band5"
+     ],
+     "device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+     "signal_level": {
+      "band2_4": 0,
+      "band5": 3
+     }
+    },
+    "mac": "02-00-00-AC-12-04",
+    "name": "Y2xpZW50LTU=",
+    "online": true,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "wireless"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-94-51-57",
+    "name": "Y2xpZW50LTY=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E2-6F-EC",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-5D-E8-51",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-68-F8-89",
+    "name": "Y2xpZW50LTg=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-A8-CA-6A",
+    "name": "Y2xpZW50LTk=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-48-45-16",
+    "name": "Y2xpZW50LTEw",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-D9-E2-A6",
+    "name": "Y2xpZW50LTEx",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-AD-43-29",
+    "name": "Y2xpZW50LTEy",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-69-6E-67",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-86-D4-5B",
+    "name": "Y2xpZW50LTEz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-CB-2D-66",
+    "name": "Y2xpZW50LTE0",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-97-EB-80",
+    "name": "Y2xpZW50LTE1",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-7F-84-6F",
+    "name": "Y2xpZW50LTE2",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-06-95-2A",
+    "name": "Y2xpZW50LTE3",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-31-61-66",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E1-E3-60",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-3F-D3-8C",
+    "name": "Y2xpZW50LTE4",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-99-B6-90",
+    "name": "Y2xpZW50LTU=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-AA-83-95",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-CB-38-29",
+    "name": "Y2xpZW50LTE5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_mesh": true,
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "10.0.68.55",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "linked_device_info": {
+     "connection_type": [
+      "band5"
+     ],
+     "device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+     "signal_level": {
+      "band2_4": 0,
+      "band5": 3
+     }
+    },
+    "mac": "02-00-00-60-2E-BD",
+    "name": "Y2xpZW50LTIw",
+    "online": true,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "wireless"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-46-FF-CE",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-86-52-01",
+    "name": "Y2xpZW50LTIx",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-03-38-8E",
+    "name": "Y2xpZW50LTIy",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-93-3C-76",
+    "name": "Y2xpZW50LTIz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-BB-B2-92",
+    "name": "Y2xpZW50LTI0",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-4F-33-BD",
+    "name": "Y2xpZW50LTY=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-31-6D-87",
+    "name": "Y2xpZW50LTM=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-B2-9A-C0",
+    "name": "Y2xpZW50LTI1",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-23-2A-27",
+    "name": "Y2xpZW50LTE5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-0C-F7-82",
+    "name": "Y2xpZW50LTI2",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-D2-D4-2B",
+    "name": "Y2xpZW50LTY=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-EF-9C-7C",
+    "name": "Y2xpZW50LTE5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-6C-87-08",
+    "name": "Y2xpZW50LTI3",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-1D-61-E7",
+    "name": "Y2xpZW50LTI4",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-75-E1-6F",
+    "name": "Y2xpZW50LTM=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E4-6E-0B",
+    "name": "Y2xpZW50LTI5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-B0-59-B8",
+    "name": "Y2xpZW50LTMw",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_mesh": true,
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "10.0.68.54",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "linked_device_info": {
+     "connection_type": [
+      "band2_4"
+     ],
+     "device_id": "FADE8A4BA17F12DD53C1081C9FCF1A0A91212407",
+     "signal_level": {
+      "band2_4": 3,
+      "band5": 0
+     }
+    },
+    "mac": "02-00-00-6E-28-17",
+    "name": "Y2xpZW50LTE4",
+    "online": true,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "wireless"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-6B-2C-00",
+    "name": "Y2xpZW50LTMx",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-C2-9A-27",
+    "name": "Y2xpZW50LTI0",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-5B-3B-B9",
+    "name": "Y2xpZW50LTY=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-B4-F6-28",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-B6-2C-5A",
+    "name": "Y2xpZW50LTMy",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-A8-F4-B7",
+    "name": "Y2xpZW50LTY=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-2E-E4-27",
+    "name": "Y2xpZW50LTEz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_mesh": true,
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "10.0.68.50",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "linked_device_info": {
+     "connection_type": [
+      "band5"
+     ],
+     "device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+     "signal_level": {
+      "band2_4": 0,
+      "band5": 3
+     }
+    },
+    "mac": "02-00-00-EA-94-70",
+    "name": "Y2xpZW50LTMz",
+    "online": true,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "wireless"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E6-64-CA",
+    "name": "Y2xpZW50LTM0",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-F9-23-9E",
+    "name": "Y2xpZW50LTMz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "10.0.68.81",
+    "linked_device_info": {
+     "connection_type": [
+      "wired"
+     ],
+     "device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+     "signal_level": {
+      "band2_4": 0,
+      "band5": 0
+     }
+    },
+    "mac": "02-00-00-3F-B3-C7",
+    "name": "Y2xpZW50LTM1",
+    "online": true,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "wired"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-51-95-EA",
+    "name": "Y2xpZW50LTM2",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-69-73-92",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-9E-EE-2A",
+    "name": "Y2xpZW50LTM3",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-D7-51-22",
+    "name": "Y2xpZW50LTM4",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "history_wire_type": "wireless",
+    "interface": "main",
+    "ip": "",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "mac": "02-00-00-1C-56-75",
+    "name": "Y2xpZW50LTM5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-98-5C-FF",
+    "name": "Y2xpZW50LTQw",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E1-ED-5B",
+    "name": "Y2xpZW50LTE2",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-35-39-B7",
+    "name": "Y2xpZW50LTQx",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-AA-47-75",
+    "name": "Y2xpZW50LTQy",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-BB-8A-8C",
+    "name": "Y2xpZW50LTEz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-F0-90-E6",
+    "name": "Y2xpZW50LTMy",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-46-56-85",
+    "name": "Y2xpZW50LTE5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-9E-E0-1D",
+    "name": "Y2xpZW50LTQz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-82-C8-66",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-84-AA-CC",
+    "name": "Y2xpZW50LTg=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-FD-3F-31",
+    "name": "Y2xpZW50LTQ0",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "tablet",
+    "enable_priority": false,
+    "history_wire_type": "wireless",
+    "interface": "main",
+    "ip": "",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "mac": "02-00-00-2B-EA-F0",
+    "name": "Y2xpZW50LTQ1",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-EE-D9-17",
+    "name": "Y2xpZW50LTQ2",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-CE-2F-EB",
+    "name": "Y2xpZW50LTQ3",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-A8-0B-9A",
+    "name": "Y2xpZW50LTQ=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-3A-52-91",
+    "name": "Y2xpZW50LTQ4",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-DA-17-14",
+    "name": "Y2xpZW50LTY=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-A1-5E-9C",
+    "name": "Y2xpZW50LTQ5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_mesh": true,
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "linked_device_info": {
+     "connection_type": [
+      "band2_4"
+     ],
+     "device_id": "FADE1A3C6A3937BD31342A0D9E2F8486983CC456",
+     "signal_level": {
+      "band2_4": 2,
+      "band5": 0
+     }
+    },
+    "mac": "02-00-00-D0-90-42",
+    "name": "Y2xpZW50LTUw",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "wireless"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-55-CB-1D",
+    "name": "Y2xpZW50LTUx",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "history_wire_type": "wireless",
+    "interface": "main",
+    "ip": "",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "mac": "02-00-00-9A-44-88",
+    "name": "Y2xpZW50LTUy",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-B8-6C-1A",
+    "name": "Y2xpZW50LTUz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-58-35-37",
+    "name": "Y2xpZW50LTE5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-8A-90-FA",
+    "name": "Y2xpZW50LTU0",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_mesh": true,
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "10.0.68.52",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "linked_device_info": {
+     "connection_type": [
+      "band5"
+     ],
+     "device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+     "signal_level": {
+      "band2_4": 0,
+      "band5": 3
+     }
+    },
+    "mac": "02-00-00-31-CB-3B",
+    "name": "Y2xpZW50LTU1",
+    "online": true,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "wireless"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-D5-0A-AC",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-4A-95-FB",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E0-27-1B",
+    "name": "Y2xpZW50LTU2",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-F1-C8-52",
+    "name": "Y2xpZW50LTU3",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-B1-DD-19",
+    "name": "Y2xpZW50LTU4",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E2-17-21",
+    "name": "Y2xpZW50LTI=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-56-64-2D",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-20-59-C1",
+    "name": "Y2xpZW50LTE=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-5C-25-4F",
+    "name": "Y2xpZW50LTU5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-F1-03-67",
+    "name": "Y2xpZW50LTQw",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "history_wire_type": "wireless",
+    "interface": "main",
+    "ip": "",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "mac": "02-00-00-88-B0-E5",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E2-D1-3F",
+    "name": "Y2xpZW50LTYw",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E9-F1-7A",
+    "name": "Y2xpZW50LTYx",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-45-E7-22",
+    "name": "Y2xpZW50LTMz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-A5-E0-B7",
+    "name": "Y2xpZW50LTYy",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-39-74-AE",
+    "name": "Y2xpZW50LTYz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-85-AC-2A",
+    "name": "Y2xpZW50LTE5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-45-08-08",
+    "name": "Y2xpZW50LTY0",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-30-00-7D",
+    "name": "Y2xpZW50LTM=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_mesh": true,
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "10.0.68.56",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "linked_device_info": {
+     "connection_type": [
+      "band5"
+     ],
+     "device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+     "signal_level": {
+      "band2_4": 0,
+      "band5": 3
+     }
+    },
+    "mac": "02-00-00-AF-79-DD",
+    "name": "Y2xpZW50LTY1",
+    "online": true,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "wireless"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-87-19-D3",
+    "name": "Y2xpZW50LTY=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-B7-A3-35",
+    "name": "Y2xpZW50LTY2",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "tablet",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-98-DF-90",
+    "name": "Y2xpZW50LTY3",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-62-F9-11",
+    "name": "Y2xpZW50LTY4",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-F9-9B-CA",
+    "name": "Y2xpZW50LTY5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-B2-77-DE",
+    "name": "Y2xpZW50LTcw",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-59-BE-5E",
+    "name": "Y2xpZW50LTU3",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-CE-83-6E",
+    "name": "Y2xpZW50LTcx",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "other",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-F2-98-DB",
+    "name": "Y2xpZW50LTY=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-7B-BA-76",
+    "name": "Y2xpZW50LTcy",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-19-BE-A9",
+    "name": "Y2xpZW50LTE5",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E8-5B-49",
+    "name": "Y2xpZW50LTcz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-9D-E6-8B",
+    "name": "Y2xpZW50LTE4",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "tablet",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-F4-E6-C3",
+    "name": "Y2xpZW50LTY3",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-D2-BB-A4",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-9F-43-56",
+    "name": "Y2xpZW50LTMz",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-B1-E8-87",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-C7-79-BA",
+    "name": "Y2xpZW50LTc0",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-E3-E1-E5",
+    "name": "Y2xpZW50LTc=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_mesh": true,
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "10.0.68.51",
+    "link_priority": {
+     "band_auto": true,
+     "device_auto": true
+    },
+    "linked_device_info": {
+     "connection_type": [
+      "band5"
+     ],
+     "device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+     "signal_level": {
+      "band2_4": 0,
+      "band5": 3
+     }
+    },
+    "mac": "02-00-00-B6-01-BB",
+    "name": "Y2xpZW50LTQ4",
+    "online": true,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "wireless"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-C2-49-E1",
+    "name": "Y2xpZW50LTU=",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "tablet",
+    "enable_priority": false,
+    "history_wire_type": "wired",
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-5A-D2-3E",
+    "name": "Y2xpZW50LTc1",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "pc",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-05-5F-85",
+    "name": "Y2xpZW50LTc2",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "phone",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-98-33-97",
+    "name": "Y2xpZW50LTc3",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   },
+   {
+    "access_host": "1",
+    "client_type": "iot_device",
+    "enable_priority": false,
+    "interface": "main",
+    "ip": "",
+    "mac": "02-00-00-83-C3-17",
+    "name": "Y2xpZW50LTc4",
+    "online": false,
+    "owner_id": "",
+    "remain_time": 0,
+    "space_id": "1",
+    "time_period": 0,
+    "wire_type": "unknown"
+   }
+  ],
+  "priority_count_max": 16
+ },
+ "client_list_speed": {
+  "client_list_speed": [
+   {
+    "down_speed": 0,
+    "in_hnat": false,
+    "mac": "02-00-00-EA-94-70",
+    "up_speed": 0
+   },
+   {
+    "down_speed": 0,
+    "in_hnat": false,
+    "mac": "02-00-00-B6-01-BB",
+    "up_speed": 0
+   },
+   {
+    "down_speed": 1,
+    "in_hnat": false,
+    "mac": "02-00-00-AC-12-04",
+    "up_speed": 1
+   },
+   {
+    "down_speed": 15,
+    "in_hnat": false,
+    "mac": "02-00-00-60-2E-BD",
+    "up_speed": 25
+   },
+   {
+    "down_speed": 0,
+    "in_hnat": false,
+    "mac": "02-00-00-31-CB-3B",
+    "up_speed": 0
+   },
+   {
+    "down_speed": 0,
+    "in_hnat": false,
+    "mac": "02-00-00-AF-79-DD",
+    "up_speed": 0
+   },
+   {
+    "down_speed": 0,
+    "in_hnat": false,
+    "mac": "02-00-00-3F-B3-C7",
+    "up_speed": 0
+   }
+  ]
+ },
+ "cloud_service_state_check": {
+  "error_code": 0
+ },
+ "ddns": {
+  "ap_changed": false,
+  "ddns_enable": true,
+  "ddns_info": {
+   "connection_status": "success",
+   "ddns_status": true,
+   "domain_name": "example.tplinkdns.com",
+   "mode": "tp_link"
+  }
+ },
+ "device_led_category": {
+  "__error__": "business error 12 (opcode 0x42f7)"
+ },
+ "device_list": {
+  "device_list": [
+   {
+    "bssid_2g": "02:00:00:EB:BE:FC",
+    "bssid_5g": "02:00:00:E6:F1:9A",
+    "bssid_sta_2g": "",
+    "bssid_sta_5g": "",
+    "connection_type": [],
+    "custom_nickname": "dW5pdC0x",
+    "device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "device_model": "X1500",
+    "device_type": "HOMEWIFISYSTEM",
+    "eth_bkhl_ports": [],
+    "group_status": "connected",
+    "hardware_ver": "1.0",
+    "hw_id": "FADEA77A2556A2D49A7C3BD4496E9B2E",
+    "inet_error_msg": "well",
+    "inet_status": "online",
+    "ip": "10.0.68.1",
+    "mac": "02-00-00-9D-EE-52",
+    "master_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "nand_flash": true,
+    "nickname": "custom",
+    "oem_id": "FADE195DB363B7C8D857EE8E8133A141",
+    "oversized_firmware": false,
+    "owner_transfer": true,
+    "parent_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "product_level": 200,
+    "role": "master",
+    "set_gateway_support": true,
+    "signal_level": {
+     "band2_4": "0",
+     "band5": "0"
+    },
+    "software_ver": "1.1.7 Build 20240911 Rel. 53484",
+    "speed_diagnose": true,
+    "speed_get_support": true,
+    "support_plc": false,
+    "topology": {
+     "auto": true,
+     "device_id": ""
+    }
+   },
+   {
+    "bssid_2g": "02:00:00:30:7E:1F",
+    "bssid_5g": "02:00:00:A2:7A:9B",
+    "bssid_sta_2g": "02:00:00:C7:00:9F",
+    "bssid_sta_5g": "02:00:00:56:30:59",
+    "connection_type": [
+     "wired"
+    ],
+    "custom_nickname": "dW5pdC0y",
+    "device_id": "FADE02CF3282898BB50207525289A9568BB4C90D",
+    "device_model": "X1500",
+    "device_type": "HOMEWIFISYSTEM",
+    "enable_gateway_feature": true,
+    "eth_bkhl_ports": [],
+    "group_status": "connected",
+    "hardware_ver": "1.0",
+    "hw_id": "FADEA77A2556A2D49A7C3BD4496E9B2E",
+    "inet_error_msg": "well",
+    "inet_status": "online",
+    "ip": "10.0.71.250",
+    "mac": "02-00-00-02-83-60",
+    "master_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "nand_flash": true,
+    "nickname": "custom",
+    "oem_id": "FADE195DB363B7C8D857EE8E8133A141",
+    "oversized_firmware": false,
+    "owner_transfer": true,
+    "parent_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "previous": "02-00-00-9D-EE-52",
+    "product_level": 200,
+    "role": "slave",
+    "set_gateway_support": true,
+    "signal_level": {
+     "band2_4": "3",
+     "band5": "3"
+    },
+    "software_ver": "1.1.7 Build 20240911 Rel. 53484",
+    "speed_get_support": true,
+    "support_plc": false
+   },
+   {
+    "bssid_2g": "02:00:00:A7:5E:35",
+    "bssid_5g": "02:00:00:97:45:1B",
+    "bssid_sta_2g": "02:00:00:EB:BE:FC",
+    "bssid_sta_5g": "02:00:00:E6:F1:9A",
+    "connection_type": [
+     "band2_4",
+     "band5"
+    ],
+    "custom_nickname": "dW5pdC0z",
+    "device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+    "device_model": "X1500",
+    "device_type": "HOMEWIFISYSTEM",
+    "enable_gateway_feature": true,
+    "group_status": "connected",
+    "hardware_ver": "1.0",
+    "hw_id": "FADEA77A2556A2D49A7C3BD4496E9B2E",
+    "inet_error_msg": "well",
+    "inet_status": "online",
+    "ip": "10.0.71.246",
+    "mac": "02-00-00-28-40-A8",
+    "master_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "nand_flash": true,
+    "nickname": "custom",
+    "oem_id": "FADE195DB363B7C8D857EE8E8133A141",
+    "oversized_firmware": false,
+    "owner_transfer": true,
+    "parent_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "previous": "02-00-00-9D-EE-52",
+    "product_level": 200,
+    "role": "slave",
+    "set_gateway_support": true,
+    "signal_level": {
+     "band2_4": "3",
+     "band5": "3"
+    },
+    "software_ver": "1.1.7 Build 20240911 Rel. 53484",
+    "speed_get_support": true,
+    "support_plc": false,
+    "topology": {
+     "auto": false,
+     "device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D"
+    }
+   },
+   {
+    "bssid_2g": "02:00:00:D0:43:A5",
+    "bssid_5g": "02:00:00:46:21:F5",
+    "bssid_sta_2g": "02:00:00:EB:BE:FC",
+    "bssid_sta_5g": "02:00:00:E6:F1:9A",
+    "connection_type": [
+     "band5"
+    ],
+    "custom_nickname": "dW5pdC00",
+    "device_id": "FADE78E9219A540A231B3BDC4F70D7C0B14A9839",
+    "device_model": "X1500",
+    "device_type": "HOMEWIFISYSTEM",
+    "enable_gateway_feature": true,
+    "group_status": "connected",
+    "hardware_ver": "1.0",
+    "hw_id": "FADEA77A2556A2D49A7C3BD4496E9B2E",
+    "inet_error_msg": "well",
+    "inet_status": "online",
+    "ip": "10.0.71.249",
+    "mac": "02-00-00-6E-CB-2B",
+    "master_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "nand_flash": true,
+    "nickname": "custom",
+    "oem_id": "FADE195DB363B7C8D857EE8E8133A141",
+    "oversized_firmware": false,
+    "owner_transfer": true,
+    "parent_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "previous": "02-00-00-9D-EE-52",
+    "product_level": 200,
+    "role": "slave",
+    "set_gateway_support": true,
+    "signal_level": {
+     "band2_4": "0",
+     "band5": "2"
+    },
+    "software_ver": "1.1.7 Build 20240911 Rel. 53484",
+    "speed_get_support": true,
+    "support_plc": false,
+    "topology": {
+     "auto": true,
+     "device_id": ""
+    }
+   },
+   {
+    "bssid_2g": "02:00:00:C7:00:9F",
+    "bssid_5g": "02:00:00:56:30:59",
+    "bssid_sta_2g": "02:00:00:A7:5E:35",
+    "bssid_sta_5g": "02:00:00:97:45:1B",
+    "connection_type": [
+     "band2_4",
+     "band5"
+    ],
+    "custom_nickname": "dW5pdC01",
+    "device_id": "FADE8A4BA17F12DD53C1081C9FCF1A0A91212407",
+    "device_model": "X1500",
+    "device_type": "HOMEWIFISYSTEM",
+    "enable_gateway_feature": true,
+    "group_status": "connected",
+    "hardware_ver": "1.0",
+    "hw_id": "FADEA77A2556A2D49A7C3BD4496E9B2E",
+    "inet_error_msg": "well",
+    "inet_status": "online",
+    "ip": "10.0.71.248",
+    "mac": "02-00-00-B6-76-FB",
+    "master_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "nand_flash": true,
+    "nickname": "custom",
+    "oem_id": "FADE195DB363B7C8D857EE8E8133A141",
+    "oversized_firmware": false,
+    "owner_transfer": true,
+    "parent_device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+    "previous": "02-00-00-28-40-A8",
+    "product_level": 200,
+    "role": "slave",
+    "set_gateway_support": true,
+    "signal_level": {
+     "band2_4": "2",
+     "band5": "2"
+    },
+    "software_ver": "1.1.7 Build 20240911 Rel. 53484",
+    "speed_get_support": true,
+    "support_plc": false,
+    "topology": {
+     "auto": true,
+     "device_id": ""
+    }
+   },
+   {
+    "bssid_2g": "02:00:00:C3:BF:91",
+    "bssid_5g": "02:00:00:0E:1B:3C",
+    "bssid_sta_2g": "02:00:00:30:7E:1F",
+    "bssid_sta_5g": "02:00:00:A2:7A:9B",
+    "connection_type": [
+     "band2_4",
+     "band5"
+    ],
+    "custom_nickname": "dW5pdC02",
+    "device_id": "FADE1A3C6A3937BD31342A0D9E2F8486983CC456",
+    "device_model": "X1500",
+    "device_type": "HOMEWIFISYSTEM",
+    "enable_gateway_feature": true,
+    "group_status": "connected",
+    "hardware_ver": "1.0",
+    "hw_id": "FADEA77A2556A2D49A7C3BD4496E9B2E",
+    "inet_error_msg": "well",
+    "inet_status": "online",
+    "ip": "10.0.71.247",
+    "mac": "02-00-00-55-30-AB",
+    "master_device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "nand_flash": true,
+    "nickname": "custom",
+    "oem_id": "FADE195DB363B7C8D857EE8E8133A141",
+    "oversized_firmware": false,
+    "owner_transfer": true,
+    "parent_device_id": "FADE02CF3282898BB50207525289A9568BB4C90D",
+    "previous": "02-00-00-02-83-60",
+    "product_level": 200,
+    "role": "slave",
+    "set_gateway_support": true,
+    "signal_level": {
+     "band2_4": "2",
+     "band5": "2"
+    },
+    "software_ver": "1.1.7 Build 20240911 Rel. 53484",
+    "speed_get_support": true,
+    "support_plc": false,
+    "topology": {
+     "auto": true,
+     "device_id": ""
+    }
+   }
+  ]
+ },
+ "device_list_speed": {
+  "device_list_speed": [
+   {
+    "device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "down_speed": 0,
+    "in_hnat": false,
+    "up_speed": 0
+   },
+   {
+    "device_id": "FADE02CF3282898BB50207525289A9568BB4C90D",
+    "down_speed": 0,
+    "in_hnat": false,
+    "up_speed": 0
+   },
+   {
+    "device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+    "down_speed": 30,
+    "in_hnat": false,
+    "up_speed": 29
+   },
+   {
+    "device_id": "FADE78E9219A540A231B3BDC4F70D7C0B14A9839",
+    "down_speed": 21,
+    "in_hnat": false,
+    "up_speed": 15
+   },
+   {
+    "device_id": "FADE8A4BA17F12DD53C1081C9FCF1A0A91212407",
+    "down_speed": 3,
+    "in_hnat": false,
+    "up_speed": 8
+   },
+   {
+    "device_id": "FADE1A3C6A3937BD31342A0D9E2F8486983CC456",
+    "down_speed": 21,
+    "in_hnat": false,
+    "up_speed": 16
+   }
+  ]
+ },
+ "device_resource_info": {
+  "__error__": "business error 12 (opcode 0x4317)"
+ },
+ "dhcp_leases": {
+  "client_lease": [
+   {
+    "ip": "10.0.71.247",
+    "mac": "02-00-00-55-30-AB"
+   },
+   {
+    "ip": "10.0.71.250",
+    "mac": "02-00-00-02-83-60"
+   },
+   {
+    "ip": "10.0.68.57",
+    "mac": "02-00-00-AC-12-04"
+   },
+   {
+    "ip": "10.0.68.54",
+    "mac": "02-00-00-6E-28-17"
+   },
+   {
+    "ip": "10.0.68.60",
+    "mac": "02-00-00-D0-90-42"
+   },
+   {
+    "ip": "10.0.68.56",
+    "mac": "02-00-00-AF-79-DD"
+   },
+   {
+    "ip": "10.0.71.249",
+    "mac": "02-00-00-6E-CB-2B"
+   },
+   {
+    "ip": "10.0.68.50",
+    "mac": "02-00-00-EA-94-70"
+   },
+   {
+    "ip": "10.0.68.52",
+    "mac": "02-00-00-31-CB-3B"
+   },
+   {
+    "ip": "10.0.71.246",
+    "mac": "02-00-00-28-40-A8"
+   },
+   {
+    "ip": "10.0.68.81",
+    "mac": "02-00-00-3F-B3-C7"
+   },
+   {
+    "ip": "10.0.71.248",
+    "mac": "02-00-00-B6-76-FB"
+   },
+   {
+    "ip": "10.0.68.51",
+    "mac": "02-00-00-B6-01-BB"
+   },
+   {
+    "ip": "10.0.68.55",
+    "mac": "02-00-00-60-2E-BD"
+   },
+   {
+    "ip": "10.0.68.53",
+    "mac": "02-00-00-E8-5B-49"
+   }
+  ]
+ },
+ "dhcp_server": {
+  "dns1": "",
+  "dns2": "",
+  "end_ip": "10.0.71.250",
+  "gateway": "10.0.68.1",
+  "ip_amount_in_use": 15,
+  "start_ip": "10.0.68.50"
+ },
+ "dns_servers": {
+  "__error__": "error_code 1 (opcode 0x4228)"
+ },
+ "doh": {
+  "__error__": "business error 12 (opcode 0x43d0)"
+ },
+ "doh_dot_server_test": {
+  "__error__": "business error 12 (opcode 0x43d3)"
+ },
+ "dpi_qos": {
+  "__error__": "business error 12 (opcode 0x4378)"
+ },
+ "family_care": {
+  "family_care": []
+ },
+ "family_time": {
+  "client_list": [],
+  "enable": "false",
+  "end_timestamp": 0,
+  "remaining_time": 0,
+  "time": 0
+ },
+ "firmware": {
+  "__error__": "error_code 1 (opcode 0x4301)"
+ },
+ "fixed_wan_port": {
+  "fixed_wan_port": -1,
+  "linked_port": -1,
+  "port_list": [
+   {
+    "ethernet_physical_speed": "1000",
+    "is_iptv": false,
+    "port": 0
+   },
+   {
+    "ethernet_physical_speed": "1000",
+    "is_iptv": false,
+    "port": 1
+   },
+   {
+    "ethernet_physical_speed": 1000,
+    "is_iptv": false,
+    "port": 2
+   }
+  ]
+ },
+ "homeshield": {
+  "intrusion_prevention": false,
+  "iot_protection": false,
+  "web_protection": false
+ },
+ "ieee_802_11r": {
+  "enable": true
+ },
+ "internet_backup": {
+  "__error__": "business error 12 (opcode 0x43e0)"
+ },
+ "iot_scan": {
+  "iot_client_list": [],
+  "iot_count_per_cate_max": 32,
+  "scan_status": "idle",
+  "scan_wait_time": 0
+ },
+ "iptv_vlan": {
+  "vlan": {
+   "enable": false,
+   "iptv_enable": false,
+   "iptv_port": {
+    "port_mode": "WAN",
+    "ports": [
+     {
+      "index": 1,
+      "port": -1
+     },
+     {
+      "index": 0,
+      "port": -1
+     },
+     {
+      "index": 2,
+      "port": -1
+     }
+    ],
+    "uplink_port": {
+     "device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+     "port": 1
+    }
+   },
+   "support_tag_802_1q": true
+  }
+ },
+ "ipv6": {
+  "enable_ipv6": false
+ },
+ "lan_ip": {
+  "dns_server_ip": [
+   "10.0.2.1",
+   "10.0.2.1"
+  ],
+  "lan_ip": {
+   "ip": "10.0.68.1",
+   "mask": "255.255.252.0"
+  },
+  "wan_ip": [
+   "10.0.2.101"
+  ]
+ },
+ "led_schedule": {
+  "enable": true,
+  "enable_night_mode": false,
+  "time_begin": 1320,
+  "time_end": 420
+ },
+ "mac_clone": {
+  "enable": false
+ },
+ "mac_clone_client_list": {
+  "__error__": "business error 12 (opcode 0x4293)"
+ },
+ "messages": {
+  "message_list": [
+   {
+    "content": {
+     "month": "11",
+     "year": "2026"
+    },
+    "message_id": "fade7595-459d-16ec-d2fd-3d11a20e6c1e",
+    "timestamp": 1796079960,
+    "type": "new_report_v2"
+   },
+   {
+    "content": {
+     "date_range": "20261214-20261220"
+    },
+    "message_id": "fadeedd2-02da-0ae8-0cb5-186166c9cb00",
+    "timestamp": 1797843528,
+    "type": "new_report_weekly"
+   }
+  ]
+ },
+ "mlo": {
+  "__error__": "business error 12 (opcode 0x43b0)"
+ },
+ "monthly_report": {
+  "enable": true
+ },
+ "network_quality": {
+  "__error__": "error_code 1 (opcode 0x4265)"
+ },
+ "operation_mode": {
+  "mode": "Router",
+  "modeList": [
+   "Router",
+   "AP"
+  ]
+ },
+ "parental_controls": {
+  "black_list_max_count": 32,
+  "client_owner_max_count": 32,
+  "owner_list": [],
+  "owner_max_count": 16,
+  "white_list_max_count": 32
+ },
+ "permissions": {
+  "manager_role_list": [
+   {
+    "enable": false,
+    "role": "network_manager"
+   },
+   {
+    "enable": true,
+    "role": "iot_manager"
+   },
+   {
+    "enable": true,
+    "role": "client_manager"
+   }
+  ],
+  "permission_profile": [
+   {
+    "lock_component_list": [
+     {
+      "component": "device",
+      "lock": 1
+     },
+     {
+      "component": "wireless",
+      "lock": 1
+     },
+     {
+      "component": "wireless_band",
+      "lock": 1
+     },
+     {
+      "component": "lan_ip",
+      "lock": 1
+     },
+     {
+      "component": "dhcp",
+      "lock": 1
+     },
+     {
+      "component": "vlan",
+      "lock": 1
+     },
+     {
+      "component": "mac_clone",
+      "lock": 1
+     },
+     {
+      "component": "operation_mode",
+      "lock": 1
+     },
+     {
+      "component": "pppoe_service",
+      "lock": 1
+     }
+    ],
+    "role": "network_manager"
+   },
+   {
+    "forbidden_component_list": [
+     "tpra",
+     "tapo",
+     "philips_hue",
+     "automation",
+     "one_click",
+     "iot_client"
+    ],
+    "lock_component_list": [
+     {
+      "component": "space",
+      "lock": 4
+     }
+    ],
+    "role": "iot_manager"
+   },
+   {
+    "lock_component_list": [
+     {
+      "component": "client",
+      "lock": 1
+     },
+     {
+      "component": "client_mesh",
+      "lock": 1
+     },
+     {
+      "component": "blacklist",
+      "lock": 1
+     },
+     {
+      "component": "space",
+      "lock": 2
+     }
+    ],
+    "role": "client_manager"
+   }
+  ]
+ },
+ "port_forwarding": {
+  "port_forwarding_list": [
+   {
+    "external_port": "222",
+    "internal_ip": "10.0.68.62",
+    "internal_port": "222",
+    "port_forwarding_id": "1",
+    "protocol": "tcp",
+    "service_name": "c2VydmljZS0x",
+    "service_type": "custom"
+   },
+   {
+    "external_port": "22",
+    "internal_ip": "10.0.68.59",
+    "internal_port": "22",
+    "port_forwarding_id": "3",
+    "protocol": "all",
+    "service_name": "c2VydmljZS0y",
+    "service_type": "custom"
+   },
+   {
+    "external_port": "9090",
+    "internal_ip": "10.0.68.55",
+    "internal_port": "9090",
+    "port_forwarding_id": "2",
+    "protocol": "all",
+    "service_name": "c2VydmljZS0z",
+    "service_type": "custom"
+   },
+   {
+    "external_port": "22000",
+    "internal_ip": "10.0.68.31",
+    "internal_port": "22000",
+    "port_forwarding_id": "4",
+    "protocol": "all",
+    "service_name": "c2VydmljZS00",
+    "service_type": "custom"
+   }
+  ],
+  "port_forwarding_list_max_count": 64
+ },
+ "privacy_policy": {
+  "__error__": "business error 12 (opcode 0x4385)"
+ },
+ "qos_bandwidth": {
+  "downstream_bandwidth": 100,
+  "downstream_bandwidth_max": 1024000,
+  "enable": false,
+  "has_set_bandwidth": false,
+  "upstream_bandwidth": 100,
+  "upstream_bandwidth_max": 1024000
+ },
+ "reboot_schedule": {
+  "enable": false,
+  "setting": {
+   "mode": "every_day",
+   "time": 180
+  }
+ },
+ "reservations": {
+  "reservation_list": [
+   {
+    "ip": "10.0.68.62",
+    "mac": "02-00-00-79-2A-E9"
+   },
+   {
+    "ip": "10.0.68.31",
+    "mac": "02-00-00-D2-D4-2B"
+   },
+   {
+    "ip": "10.0.68.59",
+    "mac": "02-00-00-85-84-32"
+   },
+   {
+    "ip": "10.0.68.55",
+    "mac": "02-00-00-60-2E-BD"
+   }
+  ],
+  "reservation_list_max_count": 64
+ },
+ "rooms": {
+  "space_count_max": 16,
+  "space_list": [
+   {
+    "is_default": "true",
+    "name": "aG9tZQ==",
+    "space_id": "1"
+   },
+   {
+    "is_default": "true",
+    "name": "c3R1ZHk=",
+    "space_id": "8"
+   },
+   {
+    "is_default": "true",
+    "name": "aGFsbHdheQ==",
+    "space_id": "3"
+   },
+   {
+    "is_default": "true",
+    "name": "YmVkcm9vbQ==",
+    "space_id": "2"
+   },
+   {
+    "is_default": "true",
+    "name": "bGl2aW5nX3Jvb20=",
+    "space_id": "5"
+   },
+   {
+    "is_default": "true",
+    "name": "a2l0Y2hlbg==",
+    "space_id": "4"
+   },
+   {
+    "is_default": "true",
+    "name": "b2ZmaWNl",
+    "space_id": "7"
+   },
+   {
+    "is_default": "true",
+    "name": "bWFzdGVyX2JlZHJvb20=",
+    "space_id": "6"
+   }
+  ]
+ },
+ "scenes": {
+  "action_count_max": 3,
+  "alexa_scene_count_max": 25,
+  "scene_count_max": 25,
+  "scene_list": []
+ },
+ "sip_alg": {
+  "enable": true
+ },
+ "speedtest": {
+  "down_speed": -1,
+  "last_speed_test_time": 0,
+  "status": "idle",
+  "up_speed": -1
+ },
+ "static_routes": {
+  "__error__": "business error 12 (opcode 0x4294)"
+ },
+ "system_info": {
+  "component_list": [
+   {
+    "id": "firmware",
+    "ver_code": 2
+   },
+   {
+    "id": "11r",
+    "ver_code": 1
+   },
+   {
+    "id": "vlan",
+    "ver_code": 1
+   }
+  ],
+  "operation_mode": "Router",
+  "working_status": "well"
+ },
+ "system_routes": {
+  "__error__": "business error 12 (opcode 0x4298)"
+ },
+ "tasks": {
+  "action_count_max": 3,
+  "task_count_max": 25,
+  "task_list": [],
+  "trigger_count_max": 3
+ },
+ "time_machine": {
+  "__error__": "business error 12 (opcode 0x432b)"
+ },
+ "timezone": {
+  "__error__": "business error 12 (opcode 0x427c)"
+ },
+ "tss_device_list": {
+  "__error__": "business error 12 (opcode 0x43bb)"
+ },
+ "upnp": {
+  "enable": true
+ },
+ "usb_devices": {
+  "__error__": "business error 12 (opcode 0x4381)"
+ },
+ "usb_scan": {
+  "__error__": "business error 12 (opcode 0x4380)"
+ },
+ "usb_sharing": {
+  "__error__": "business error 12 (opcode 0x4383)"
+ },
+ "vpn_client_info": {
+  "__error__": "business error 12 (opcode 0x4370)"
+ },
+ "vpn_config": {
+  "__error__": "business error 12 (opcode 0x4360)"
+ },
+ "vpn_discover": {
+  "__error__": "business error 12 (opcode 0x43e2)"
+ },
+ "wan_lan_status": {
+  "lan": {
+   "ip_info": {
+    "ip": "10.0.68.1",
+    "mac": "02-00-00-9D-EE-52",
+    "mask": "255.255.252.0"
+   }
+  },
+  "wan": {
+   "dial_type": "dynamic_ip",
+   "enable_auto_dns": true,
+   "enable_ping": true,
+   "ip_info": {
+    "dns1": "10.0.2.1",
+    "dns2": "10.0.2.1",
+    "gateway": "10.0.2.1",
+    "ip": "10.0.2.101",
+    "mac": "02-00-00-DA-DA-75",
+    "mask": "255.255.255.0"
+   }
+  }
+ },
+ "wifi_bands": {
+  "__error__": "error_code 1 (opcode 0x42f0)"
+ },
+ "wifi_bands_info": {
+  "band2_4": {
+   "backhaul": {
+    "channel": "10"
+   },
+   "guest": {
+    "access_duration": "14400",
+    "bandwidth_limit": {
+     "downstream_bandwidth": 102400,
+     "enable": false,
+     "upstream_bandwidth": 102400
+    },
+    "enable": false,
+    "enable_wpa3": false,
+    "encryption_mode": "none",
+    "host_isolation": true,
+    "need_set_vlan": true,
+    "password": "bm90LWEtcmVhbC1wYXNzd29yZA==",
+    "ssid": "RXhhbXBsZVdpRmlfR3Vlc3Q=",
+    "vlan_id": 591
+   },
+   "host": {
+    "enable": true,
+    "enable_hide_ssid": false,
+    "enable_wpa3": false,
+    "encryption_mode": "wpa2",
+    "password": "bm90LWEtcmVhbC1wYXNzd29yZA==",
+    "ssid": "RXhhbXBsZVdpRmk="
+   },
+   "radio": {
+    "channel": "0",
+    "enable": true,
+    "htmode": "HT40",
+    "hwmode": "11ng"
+   }
+  },
+  "band5_1": {
+   "backhaul": {
+    "channel": "48"
+   },
+   "guest": {
+    "access_duration": "14400",
+    "bandwidth_limit": {
+     "downstream_bandwidth": 102400,
+     "enable": false,
+     "upstream_bandwidth": 102400
+    },
+    "enable": false,
+    "enable_wpa3": false,
+    "encryption_mode": "none",
+    "host_isolation": true,
+    "need_set_vlan": true,
+    "password": "bm90LWEtcmVhbC1wYXNzd29yZA==",
+    "ssid": "RXhhbXBsZVdpRmlfR3Vlc3Q=",
+    "vlan_id": 591
+   },
+   "host": {
+    "enable": true,
+    "enable_hide_ssid": false,
+    "enable_wpa3": false,
+    "encryption_mode": "wpa2",
+    "password": "bm90LWEtcmVhbC1wYXNzd29yZA==",
+    "ssid": "RXhhbXBsZVdpRmk="
+   },
+   "radio": {
+    "channel": "0",
+    "enable": true,
+    "htmode": "HT80",
+    "hwmode": "11ac"
+   }
+  }
+ },
+ "wireless_link": {
+  "__error__": "business error 12 (opcode 0x4318)"
+ },
+ "wps": {
+  "scanning_time": 120,
+  "wps_list": [
+   {
+    "client_accessed": false,
+    "device_id": "FADE02CF3282898BB50207525289A9568BB4C90D",
+    "last_error_code": 0,
+    "remaing_time": 0,
+    "wps_state": "idle"
+   },
+   {
+    "client_accessed": false,
+    "device_id": "FADE51FCCFA0546D49CCC6AD1E4A445D24362CB6",
+    "last_error_code": 0,
+    "remaing_time": 0,
+    "wps_state": "idle"
+   },
+   {
+    "client_accessed": false,
+    "device_id": "FADE78E9219A540A231B3BDC4F70D7C0B14A9839",
+    "last_error_code": 0,
+    "remaing_time": 0,
+    "wps_state": "idle"
+   },
+   {
+    "client_accessed": false,
+    "device_id": "FADE8A4BA17F12DD53C1081C9FCF1A0A91212407",
+    "last_error_code": 0,
+    "remaing_time": 0,
+    "wps_state": "idle"
+   },
+   {
+    "client_accessed": false,
+    "device_id": "FADE1A3C6A3937BD31342A0D9E2F8486983CC456",
+    "last_error_code": 0,
+    "remaing_time": 0,
+    "wps_state": "idle"
+   },
+   {
+    "client_accessed": false,
+    "device_id": "FADE195EF4FC32511C96D5F54EA857021F2E2C2D",
+    "last_error_code": 0,
+    "remaing_time": 0,
+    "wps_state": "idle"
+   }
+  ]
+ }
+}
