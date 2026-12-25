@@ -130,6 +130,12 @@ one cloud-backed check.
 for response shapes (device names and nicknames are base64) and a test asserts
 the opcode table agrees with it.
 
+The fixture values are **anonymised**: MAC addresses, IPs, device ids, SSIDs,
+the Wi-Fi passphrase, unit/client names and the DDNS hostname were replaced by
+deterministic fakes of the same shape by
+`tests/tools/sanitize_snapshot.py` (re-run it on any new capture before adding
+it to the repo). Only the response shapes are real.
+
 ## Troubleshooting
 
 | symptom | meaning |
@@ -144,4 +150,3 @@ the opcode table agrees with it.
 Build with `-d:nimdecoTrace` to print every SSH message type, auth event and
 received channel chunk.
 
-Contributors: see `coordination.md` for ownership and the shared API contract.

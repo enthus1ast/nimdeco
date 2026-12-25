@@ -127,7 +127,7 @@
       (width 99)
       (height 14)
       (font (size 10) (style (set fsBold)))
-      (hint "Live client: nimdeco (read-only). Writes are refused by the library — see ../coordination.md.")
+      (hint "Live client: nimdeco (read-only). Writes are refused by the library.")
       (caption "nimdeco · read-only")))
   (object :Tree1 TreeView
     (top 80)
@@ -136,6 +136,7 @@
     (align alLeft)
     (showRoot (false))
     (itemHeight 26)
+    (readOnly (true))
     (onChange Tree1Change))
   (object :RightPanel Panel
     (left 236)

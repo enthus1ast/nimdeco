@@ -6,7 +6,7 @@
 ## pattern (never seen in a capture) needs the extra "allow unconfirmed".
 ##
 ## The send itself goes through `writes.nim`, which refuses: nimdeco is a
-## read-only client (see ../coordination.md). The guards below are the real
+## read-only client. The guards below are the real
 ## pydeco ones; the refusal is the library's policy.
 {.push warning[UnusedImport]: off.}
 import std/[json, strutils, tables, sequtils, algorithm]

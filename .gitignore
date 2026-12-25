@@ -4,3 +4,18 @@
 *.o
 nimcache/
 tests/nimcache/
+tests/tools/__pycache__/
+
+# credentials and captures: never commit these
+credentials
+credentials.json
+.deco-credentials
+.env
+.env.*
+*.pem
+*.key
+# raw (un-anonymised) router captures -- run tests/tools/sanitize_snapshot.py
+# before adding anything under tests/fixtures/
+raw-snapshot*.json
+*-raw.json
+/tests/test_framing

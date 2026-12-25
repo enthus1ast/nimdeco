@@ -6,7 +6,7 @@
 ## toolbar.
 ##
 ## The backend is nimdeco (read-only): reads go through `deco_session`, the
-## write path through `writes.nim` (which refuses — see ../coordination.md).
+## write path through `writes.nim` (which refuses: nimdeco is read-only).
 {.push warning[UnusedImport]: off.}
 import std/[json, strutils, tables, sequtils, algorithm, base64]
 import nimvcl/prelude

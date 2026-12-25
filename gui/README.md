@@ -3,9 +3,9 @@
 A NimRAD / [nimvcl](../../nimvcl) GUI for controlling TP-Link Deco mesh
 routers, oriented on [pydeco](../../pydeco)'s functionality. It is
 **functional**: it talks to the real [nimdeco](../src) client over SSH/TMP.
-nimdeco is deliberately **read-only** (see [../coordination.md](../coordination.md)),
-so the write dialog enforces pydeco's guards and then the send is refused by
-policy — the UI never pretends a write happened.
+nimdeco is deliberately **read-only**, so the write dialog enforces pydeco's
+guards and then the send is refused by policy — the UI never pretends a write
+happened.
 
 ## What it does (mirrors pydeco)
 
@@ -52,8 +52,7 @@ policy — the UI never pretends a write happened.
 
 Reads use nimdeco directly (`DecoClient.get` / `snapshotList`, `ReadOps`,
 `findOp`, `categories`). `decomock_opcodes.nim` only supplies the write-side
-metadata until nimdeco exports a data-only `WriteSpec` table (asked for in
-coordination.md).
+metadata until nimdeco exports a data-only `WriteSpec` table.
 
 ## Build and run
 

@@ -2,7 +2,7 @@
 ##
 ## This is the seam between the GUI and nimdeco. The forms never touch the
 ## transport directly; they go through here. `writes.nim` is the (refusing)
-## write path — nimdeco is deliberately read-only, see ../coordination.md.
+## write path — nimdeco is deliberately read-only.
 import nimdeco/client
 
 var decoClient*: DecoClient = nil
