@@ -104,8 +104,7 @@
       (align alClient)
       (viewStyle vsReport)
       (rowSelect (true))
-      (gridLines (true))
-      (showClippedHints (true)))
+      (gridLines (true)))
     (object :JsonMemo Memo
       (align alBottom)
       (height 176)

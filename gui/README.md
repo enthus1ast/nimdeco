@@ -73,6 +73,16 @@ NIMVCL_SCREENSHOT=/tmp/raw.png NIMVCL_SHOTFORM=raw ./build/deco_control
 NIMVCL_SCREENSHOT=/tmp/snap.png NIMVCL_SHOTFORM=snap ./build/deco_control
 ```
 
+## NimRAD designer notes
+
+A `.nif` property must be in nimvcl's **property registry** (`dsl/props_std.nim`)
+for the NimRAD form designer to load the unit. `loadForm` at compile time only
+emits plain assignments, so a plain accessor pair (`showClippedHints` on
+`ListView`) compiles and runs fine but makes the designer refuse the whole
+form with `class \`ListView\` has no property \`showClippedHints\`` (and an
+empty design surface). Keep `.nif` properties to registered ones; set the
+rest from code in the unit's `.nim`.
+
 ## TODO
 
 - Live summary header from `system_info` + `device_list`.
