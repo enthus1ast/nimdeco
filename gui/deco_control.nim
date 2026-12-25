@@ -4,6 +4,8 @@
 ##   NIMVCL_SCREENSHOT=path.png   lay out, render one frame and exit
 ##   NIMVCL_SHOTFORM=write|raw|snap  (screenshot) shoot that dialog, or the
 ##                                snapshot summary view, instead
+##   NIMVCL_SORTCOL=<n>           (snap shot) sort by that column, like a
+##                                header click; NIMVCL_SORTDESC=1 reverses it
 ##   NIMVCL_DARK=1                dark theme
 ##
 ## Flags:
@@ -14,9 +16,10 @@
 ##   --selftest-snapshot          headless live check of the worker thread:
 ##                                connect, sweep every domain on the worker,
 ##                                pump the UI loop until the summary arrives
-import std/[os, json, times, monotimes]
+import std/[os, json, times, monotimes, strutils]
 import nimvcl/prelude
 import nimvcl/platform/sdlutil
+import nimvcl/controls/listview
 import nimdeco/client
 # nimrad: imports begin
 {.push warning[UnusedImport]: off.}
@@ -91,6 +94,15 @@ proc shotSummary(mainForm: DecoMainForm) =
     SnapshotRow(name: "usb_devices", category: "usb",
                 status: "business error 12 (opcode 0x4381)", entries: 0)]
   mainForm.renderSnapshot(s)
+  # NIMVCL_SORTCOL=<n> [+ NIMVCL_SORTDESC=1]: what a header click does
+  let colTxt = getEnv("NIMVCL_SORTCOL")
+  if colTxt.len > 0:
+    var col = -1
+    try: col = parseInt(colTxt)
+    except ValueError: col = -1
+    if col >= 0:
+      let order = if getEnv("NIMVCL_SORTDESC") == "1": soDescending else: soAscending
+      mainForm.sortItemsBy(col, order)
 
 proc main() =
   if "--selftest" in commandLineParams():

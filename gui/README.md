@@ -16,8 +16,10 @@ policy — the UI never pretends a write happened.
   domains in 11 categories), grouped by `category`.
 - **Report view + raw JSON**: pick a domain, see its result as a table (the
   first array-of-objects field becomes rows) and the raw JSON response below.
-  Base64 nicknames (`name`, `custom_nickname`, …) are decoded for display;
-  domains the unit does not support (`__error__`) render as a message.
+  Click a column header to sort by it, click again to reverse; numbers sort
+  numerically, text case-insensitively, and the arrow shows the order. Base64
+  nicknames (`name`, `custom_nickname`, …) are decoded for display; domains the
+  unit does not support (`__error__`) render as a message.
 - **Snapshot**: read every domain over one login (~25 s on a real Deco). The
   sweep runs on a **worker thread** (`snapshot_worker.nim`), so the window
   keeps repainting; the summary (one row per domain: category, status, size)

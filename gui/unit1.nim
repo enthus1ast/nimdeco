@@ -35,6 +35,14 @@ type
   NodeData = ref object of RootObj
     domain*: string ## the read name; "" on category nodes
 
+  Cell = object
+    text: string        ## what the report view shows
+    num: float64        ## sort value when `isNum`
+    isNum: bool         ## true when the JSON value was a number
+
+  RowData = ref object of RootObj
+    cells: seq[Cell]    ## one per column, for the header-click sort
+
 loadForm DecoMainForm, "unit1.nif":
   var currentDomain: string
   var pendingDomain: string ## a domain clicked while a sweep was running
@@ -80,6 +88,66 @@ proc sortedKeys(doc: JsonNode): seq[string] =
   for k in doc.keys.toSeq(): result.add k
   result = algorithm.sorted(result)
 
+# ------------------------------------------------------------------ sorting
+
+proc textCell(s: string): Cell = Cell(text: s)
+
+proc numCell(text: string, num: float64): Cell =
+  Cell(text: text, num: num, isNum: true)
+
+proc valueCell(disp: string, v: JsonNode): Cell =
+  ## A cell that sorts numerically when the JSON value is a number
+  ## (555 before 91234567), as text otherwise.
+  if v != nil and v.kind in {JInt, JFloat}:
+    numCell(disp, v.getFloat())
+  else:
+    textCell(disp)
+
+proc cmpCell(a, b: Cell): int =
+  if a.isNum and b.isNum: system.cmp(a.num, b.num)
+  else: cmpIgnoreCase(a.text, b.text)
+
+proc clearTable(self: DecoMainForm) =
+  ## Drop the rows and columns and forget the sort (a new domain, new data).
+  self.DetailList.items.clear()
+  self.DetailList.columns.clear()
+  self.DetailList.sortColumn = -1
+  self.DetailList.sortOrder = soNone
+
+proc addRow(self: DecoMainForm, cells: seq[Cell]) =
+  ## One report row; the cells stay on the item so the header can sort them.
+  if cells.len == 0: return
+  var disp: seq[string]
+  for c in cells: disp.add c.text
+  let item = self.DetailList.items.add(disp[0], disp[1 .. ^1])
+  item.data = RowData(cells: cells)
+
+proc sortItemsBy*(self: DecoMainForm, col: int, order: listview.SortOrder) =
+  ## Sorts the rows by column `col` (numbers numerically, text case-insensitive)
+  ## and shows the arrow in the header.
+  self.DetailList.sortColumn = col
+  self.DetailList.sortOrder = order
+  if order == soNone: return
+  self.DetailList.sortItems(proc(a, b: ListItem): int =
+    let ra = cast[RowData](a.data)
+    let rb = cast[RowData](b.data)
+    if ra == nil or rb == nil or col < 0 or col >= ra.cells.len or
+       col >= rb.cells.len:
+      return 0
+    result = cmpCell(ra.cells[col], rb.cells[col])
+    if order == soDescending: result = -result)
+
+proc DetailListColumnClick(self: DecoMainForm, sender: Control,
+                           column: ListColumn) =
+  ## A press on a column header: sort by it; press it again to reverse.
+  if column == nil: return
+  let col = column.index
+  var order = soAscending
+  if self.DetailList.sortColumn == col and
+     self.DetailList.sortOrder == soAscending:
+    order = soDescending
+  self.sortItemsBy(col, order)
+
 # ------------------------------------------------------------------ rendering
 
 proc renderResult(self: DecoMainForm, name: string, doc: JsonNode) =
@@ -87,14 +155,12 @@ proc renderResult(self: DecoMainForm, name: string, doc: JsonNode) =
   ## first array-of-objects field as rows, otherwise key/value pairs.
   if doc.hasKey("__error__"):
     self.JsonMemo.text = doc["__error__"].getStr()
-    self.DetailList.items.clear()
-    self.DetailList.columns.clear()
+    self.clearTable()
     self.setStatus(name & ": not supported on this unit (" &
                      doc["__error__"].getStr() & ")")
     return
   self.JsonMemo.text = doc.pretty
-  self.DetailList.items.clear()
-  self.DetailList.columns.clear()
+  self.clearTable()
   var arrKey = ""
   for k in doc.keys.toSeq():
     let v = doc[k]
@@ -107,30 +173,35 @@ proc renderResult(self: DecoMainForm, name: string, doc: JsonNode) =
     for k in colKeys:
       self.DetailList.columns.add(k, 150)
     for item in arr:
-      var cells: seq[string]
+      var cells: seq[Cell]
       for k in colKeys:
-        cells.add(if item.hasKey(k): displayText(k, item[k]) else: "")
-      self.DetailList.items.add(cells[0], cells[1 .. ^1])
+        if item.hasKey(k):
+          cells.add valueCell(displayText(k, item[k]), item[k])
+        else:
+          cells.add textCell("")
+      self.addRow(cells)
     self.setStatus(name & ": " & $arr.len & " entries (" & arrKey & ")")
   else:
     self.DetailList.columns.add("Key", 240)
     self.DetailList.columns.add("Value", 420)
     for k in doc.sortedKeys():
-      self.DetailList.items.add(k, displayText(k, doc[k]))
+      self.addRow(@[textCell(k), valueCell(displayText(k, doc[k]), doc[k])])
     self.setStatus(name & ": " & $doc.len & " fields")
 
 proc renderSnapshot*(self: DecoMainForm, s: SnapshotSummary) =
   ## The sweep's summary: one row per domain, with its status and size.
-  self.DetailList.items.clear()
-  self.DetailList.columns.clear()
+  self.clearTable()
   self.DetailList.columns.add("domain", 170)
   self.DetailList.columns.add("category", 90)
   self.DetailList.columns.add("status", 330)
   self.DetailList.columns.add("entries", 70)
   for row in s.rows:
     let status = if row.status == "ok": "ok" else: row.status
-    let n = if row.entries > 0: $row.entries else: ""
-    self.DetailList.items.add(row.name, [row.category, status, n])
+    let entries =
+      if row.entries > 0: numCell($row.entries, float64(row.entries))
+      else: textCell("")
+    self.addRow(@[textCell(row.name), textCell(row.category), textCell(status),
+                  entries])
   self.JsonMemo.text = ""
   if s.error.len > 0:
     self.setStatus("Snapshot stopped: " & s.error & " (" & $s.ok & "/" &
@@ -147,8 +218,7 @@ proc loadDomain(self: DecoMainForm, name: string) =
     return
   if not sessionConnected():
     self.JsonMemo.text = ""
-    self.DetailList.items.clear()
-    self.DetailList.columns.clear()
+    self.clearTable()
     self.setStatus("Not connected — fill in the bar above and press Connect")
     return
   try:
@@ -240,7 +310,7 @@ proc TbDisconnectClick(self: DecoMainForm, sender: Control) =
   closeSession()
   self.setStatus("Disconnected")
   self.JsonMemo.text = ""
-  self.DetailList.items.clear()
+  self.clearTable()
 
 proc TbRefreshClick(self: DecoMainForm, sender: Control) =
   if self.currentDomain.len > 0:
