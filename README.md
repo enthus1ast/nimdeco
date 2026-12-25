@@ -102,6 +102,34 @@ echo c.token                         # 32-hex session token
 describe the table without touching the network. `DecoError.code` carries the
 business `err` / JSON `error_code` when there is one.
 
+## GUI
+
+The repo also has a desktop GUI (`gui/`, a NimRAD / nimvcl project) that
+speaks to the same read-only client — see [gui/README.md](gui/README.md).
+
+![Deco Control GUI](docs/screenshot.png)
+
+- **Domains**: every read opcode of `ReadOps`, grouped by category; picking
+  one shows the result as a table and the raw JSON below it. Base64 labels
+  (client names, nicknames) are decoded for display, domains the unit does
+  not support are shown as such.
+- **Sort**: click a column header to sort by it, click again to reverse;
+  numbers sort numerically (3, 6, 128).
+- **Snapshot**: reads all 73 domains over one login on a worker thread and
+  lists one row per domain, so the window stays responsive during the ~25 s
+  sweep.
+- **Write… / Raw…**: the guarded write dialog (pydeco's confirm +
+  allow-unconfirmed checks) and the raw opcode call. Both end at the
+  read-only wall: the library refuses writes.
+- The connection bar is prefilled from `loadCredentials()`.
+
+```sh
+cd gui && nim c -r deco_control.nim     # needs the sibling ../nimvcl checkout
+```
+
+The screenshot shows made-up data. `gui/deco_control.nim` also has headless
+`--smoke`, `--selftest` and `--selftest-snapshot` flags.
+
 ## Protocol notes
 
 - TMP type-5 packet: `[1][1][5][0][len u16][0][0][seq u32][crc u32] + payload`.

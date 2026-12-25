@@ -2,8 +2,10 @@
 ##
 ## Env (headless checks):
 ##   NIMVCL_SCREENSHOT=path.png   lay out, render one frame and exit
-##   NIMVCL_SHOTFORM=write|raw|snap  (screenshot) shoot that dialog, or the
-##                                snapshot summary view, instead
+##   NIMVCL_SHOTFORM=write|raw|snap|client  (screenshot) shoot that dialog,
+##                                the snapshot summary view, or the main window
+##                                with a made-up client_list (never the stored
+##                                credentials), instead
 ##   NIMVCL_SORTCOL=<n>           (snap shot) sort by that column, like a
 ##                                header click; NIMVCL_SORTDESC=1 reverses it
 ##   NIMVCL_DARK=1                dark theme
@@ -135,6 +137,11 @@ proc main() =
         quit "screenshot failed: " & sdlError()
     elif shotForm == "snap":
       shotSummary(mainForm)
+      if not mainForm.screenshot(shot):
+        quit "screenshot failed: " & sdlError()
+    elif shotForm == "client":
+      # the README shot: made-up credentials and a made-up client_list
+      mainForm.demoFill()
       if not mainForm.screenshot(shot):
         quit "screenshot failed: " & sdlError()
     else:

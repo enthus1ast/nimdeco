@@ -7,6 +7,8 @@ nimdeco is deliberately **read-only**, so the write dialog enforces pydeco's
 guards and then the send is refused by policy — the UI never pretends a write
 happened.
 
+![Deco Control GUI](../docs/screenshot.png)
+
 ## What it does (mirrors pydeco)
 
 - **Connection bar**: host, TP-Link account email, password, optional host-key
@@ -72,6 +74,8 @@ NIMVCL_SCREENSHOT=/tmp/deco.png ./build/deco_control
 NIMVCL_SCREENSHOT=/tmp/write.png NIMVCL_SHOTFORM=write ./build/deco_control
 NIMVCL_SCREENSHOT=/tmp/raw.png NIMVCL_SHOTFORM=raw ./build/deco_control
 NIMVCL_SCREENSHOT=/tmp/snap.png NIMVCL_SHOTFORM=snap ./build/deco_control
+# the README shot: made-up credentials + client_list (no stored creds, no router)
+NIMVCL_SCREENSHOT=../docs/screenshot.png NIMVCL_SHOTFORM=client ./build/deco_control
 ```
 
 ## NimRAD designer notes

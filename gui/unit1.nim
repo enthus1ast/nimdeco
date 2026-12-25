@@ -343,3 +343,61 @@ proc TbRawClick(self: DecoMainForm, sender: Control) =
 
 proc TbQuitClick(self: DecoMainForm, sender: Control) =
   Application.terminate()
+
+proc demoFill*(self: DecoMainForm) =
+  ## For the README screenshot (NIMVCL_SHOTFORM=client): a made-up connection
+  ## bar and a made-up `client_list` result. Nothing here comes from the
+  ## stored credentials or from a real router — the committed screenshot must
+  ## not leak either.
+  self.HostEdit.text = "192.168.68.1"
+  self.EmailEdit.text = "demo@example.com"
+  self.PassEdit.text = "not-a-real-password"
+  self.KeyEdit.text = ""
+  self.StatusBar1.panels[0].text = "Ready — press Connect"
+  # selecting the node also walks the tree to it (expands + scrolls)
+  let node = self.Tree1.items.find("client_list")
+  if node != nil: self.Tree1.selected = node
+  let doc = parseJson("""
+{
+ "priority_count_max": 16,
+ "client_list": [
+  {
+   "mac": "02-00-00-1A-2B-3C",
+   "ip": "192.168.68.50",
+   "name": "bGFwdG9w",
+   "client_type": "notebook",
+   "online": true,
+   "interface": "main",
+   "wire_type": "wireless"
+  },
+  {
+   "mac": "02-00-00-4D-5E-6F",
+   "ip": "192.168.68.51",
+   "name": "cGhvbmU=",
+   "client_type": "phone",
+   "online": true,
+   "interface": "main",
+   "wire_type": "wireless"
+  },
+  {
+   "mac": "02-00-00-7A-8B-9C",
+   "ip": "192.168.68.52",
+   "name": "dHY=",
+   "client_type": "tv",
+   "online": true,
+   "interface": "main",
+   "wire_type": "wireless"
+  },
+  {
+   "mac": "02-00-00-AD-BE-CF",
+   "ip": "192.168.68.53",
+   "name": "cHJpbnRlcg==",
+   "client_type": "printer",
+   "online": false,
+   "interface": "main",
+   "wire_type": "wired"
+  }
+ ]
+}
+""")
+  self.renderResult("client_list", doc)
