@@ -1,0 +1,119 @@
+(.nif27)
+(form :DecoMainForm Form
+  (width 1080)
+  (height 720)
+  (caption "Deco Control")
+  (position poScreenCenter)
+  (onCreate FormCreate)
+  (onClose FormClose)
+  (object :ToolBar1 ToolBar
+    (align alTop)
+    (object :TbConnect ToolButton
+      (caption "Connect")
+      (hint "Connect to the Deco (host, email and password from the bar above)")
+      (onClick TbConnectClick))
+    (object :TbDisconnect ToolButton
+      (caption "Disconnect")
+      (hint "Close the connection")
+      (onClick TbDisconnectClick))
+    (object :TbSep1 ToolButton
+      (kind tbsSeparator))
+    (object :TbRefresh ToolButton
+      (caption "Refresh")
+      (hint "Re-read the selected domain (F5)")
+      (onClick TbRefreshClick))
+    (object :TbSnapshot ToolButton
+      (caption "Snapshot")
+      (hint "Read every domain and count the results")
+      (onClick TbSnapshotClick))
+    (object :TbSep2 ToolButton
+      (kind tbsSeparator))
+    (object :TbWrite ToolButton
+      (caption "Write...")
+      (hint "Change a setting on the router (guarded: needs confirmation)")
+      (onClick TbWriteClick))
+    (object :TbRaw ToolButton
+      (caption "Raw...")
+      (hint "Call an arbitrary opcode with JSON params")
+      (onClick TbRawClick))
+    (object :TbSep3 ToolButton
+      (kind tbsSeparator))
+    (object :TbQuit ToolButton
+      (caption "Quit")
+      (hint "Quit the application")
+      (onClick TbQuitClick)))
+  (object :ConnPanel Panel
+    (align alTop)
+    (height 46)
+    (borderStyle pbNone)
+    (padding (left 8) (top 8) (right 8) (bottom 6))
+    (object :HostLbl Label
+      (left 8)
+      (top 13)
+      (caption "Host"))
+    (object :HostEdit Edit
+      (left 50)
+      (top 9)
+      (width 130)
+      (text "192.168.68.1")
+      (hint "Deco LAN IP (the router, not the modem)"))
+    (object :EmailLbl Label
+      (left 192)
+      (top 13)
+      (caption "Email"))
+    (object :EmailEdit Edit
+      (left 234)
+      (top 9)
+      (width 200)
+      (placeholder "TP-Link account email")
+      (hint "The Deco username is hex(sha1(email)) — the case matters"))
+    (object :PassLbl Label
+      (left 446)
+      (top 13)
+      (caption "Password"))
+    (object :PassEdit Edit
+      (left 512)
+      (top 9)
+      (width 140)
+      (placeholder "account password")
+      (password (true)))
+    (object :KeyLbl Label
+      (left 664)
+      (top 13)
+      (caption "Host key"))
+    (object :KeyEdit Edit
+      (left 730)
+      (top 9)
+      (width 180)
+      (placeholder "sha256 (optional pin)")
+      (hint "Optional: pin the router's SSH host key"))
+    (object :MockLbl Label
+      (left 922)
+      (top 13)
+      (caption "nimdeco · read-only")
+      (hint "Live client: nimdeco (read-only). Writes are refused by the library — see ../coordination.md.")
+      (font (size 10) (style (set fsBold)))))
+  (object :Tree1 TreeView
+    (align alLeft)
+    (width 236)
+    (showRoot (false))
+    (onChange Tree1Change))
+  (object :RightPanel Panel
+    (align alClient)
+    (object :DetailList ListView
+      (align alClient)
+      (viewStyle vsReport)
+      (rowSelect (true))
+      (gridLines (true))
+      (showClippedHints (true)))
+    (object :JsonMemo Memo
+      (align alBottom)
+      (height 176)
+      (readOnly (true))
+      (scrollBars msBoth)
+      (placeholder "Raw JSON response of the selected domain appears here")
+      (font (family "monospace") (size 11))))
+  (object :StatusBar1 StatusBar
+    (align alBottom)
+    (simplePanel (false))
+    (autoHint (true))))

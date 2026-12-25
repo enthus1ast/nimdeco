@@ -1,0 +1,37 @@
+{
+  "formatVersion": 1,
+  "name": "deco_control",
+  "mainFile": "deco_control.nim",
+  "units": [
+    {
+      "name": "unit1",
+      "nim": "unit1.nim",
+      "nfm": "unit1.nif",
+      "isForm": true,
+      "formType": "DecoMainForm"
+    },
+    {
+      "name": "unit2",
+      "nim": "unit2.nim",
+      "nfm": "unit2.nif",
+      "isForm": true,
+      "formType": "DecoWriteForm"
+    },
+    {
+      "name": "unit3",
+      "nim": "unit3.nim",
+      "nfm": "unit3.nif",
+      "isForm": true,
+      "formType": "DecoRawForm"
+    }
+  ],
+  "fonts": [],
+  "outputDir": "build",
+  "nimFlags": [],
+  "defines": [],
+  "title": "Deco Control",
+  "version": "0.1.0",
+  "runArgs": [],
+  "nimvclPath": "",
+  "autoImports": true
+}
