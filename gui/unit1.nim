@@ -25,6 +25,7 @@ import nimvcl/controls/treeview
 
 import nimdeco/client
 import deco_session
+import snapshot_worker
 import unit2
 import unit3
 
@@ -36,6 +37,11 @@ type
 
 loadForm DecoMainForm, "unit1.nif":
   var currentDomain: string
+  var pendingDomain: string ## a domain clicked while a sweep was running
+
+var mainForm: DecoMainForm = nil
+## The window, so the worker's UI-thread callback can reach it (nil when the
+## form is gone).
 
 # ------------------------------------------------------------------ helpers
 
@@ -113,8 +119,32 @@ proc renderResult(self: DecoMainForm, name: string, doc: JsonNode) =
       self.DetailList.items.add(k, displayText(k, doc[k]))
     self.setStatus(name & ": " & $doc.len & " fields")
 
+proc renderSnapshot*(self: DecoMainForm, s: SnapshotSummary) =
+  ## The sweep's summary: one row per domain, with its status and size.
+  self.DetailList.items.clear()
+  self.DetailList.columns.clear()
+  self.DetailList.columns.add("domain", 170)
+  self.DetailList.columns.add("category", 90)
+  self.DetailList.columns.add("status", 330)
+  self.DetailList.columns.add("entries", 70)
+  for row in s.rows:
+    let status = if row.status == "ok": "ok" else: row.status
+    let n = if row.entries > 0: $row.entries else: ""
+    self.DetailList.items.add(row.name, [row.category, status, n])
+  self.JsonMemo.text = ""
+  if s.error.len > 0:
+    self.setStatus("Snapshot stopped: " & s.error & " (" & $s.ok & "/" &
+                   $s.total & " domains OK)")
+  else:
+    self.setStatus("Snapshot: " & $s.ok & "/" & $s.total & " domains read OK")
+
 proc loadDomain(self: DecoMainForm, name: string) =
   self.currentDomain = name
+  if snapshotRunning():
+    # the sweep owns the connection; show this domain when it finishes
+    self.pendingDomain = name
+    self.setStatus("Snapshot in progress — " & name & " will load when it finishes")
+    return
   if not sessionConnected():
     self.JsonMemo.text = ""
     self.DetailList.items.clear()
@@ -127,6 +157,15 @@ proc loadDomain(self: DecoMainForm, name: string) =
   except DecoError as e:
     self.JsonMemo.text = "error: " & e.msg
     self.setStatus("Read failed: " & e.msg)
+
+proc snapshotDelivered(s: SnapshotSummary) {.nimcall.} =
+  ## UI thread, posted by the worker through `runOnUi`.
+  if mainForm == nil: return
+  mainForm.renderSnapshot(s)
+  let pending = mainForm.pendingDomain
+  mainForm.pendingDomain = ""
+  if pending.len > 0 and sessionConnected():
+    mainForm.loadDomain(pending)
 
 # ------------------------------------------------------------------ tree
 
@@ -159,12 +198,16 @@ proc FormCreate(self: DecoMainForm, sender: Control) =
   except CatchableError:
     discard
   self.buildTree()
+  mainForm = self
   self.onKeyDown = proc(s: Control, k: var Key, sh: ShiftState) =
     if k == keyF5:
       k = Key(0)
       if self.currentDomain.len > 0: self.loadDomain(self.currentDomain)
 
 proc FormClose(self: DecoMainForm, sender: Form, action: var CloseAction) =
+  # the worker must be gone before the connection it is reading from goes away
+  stopSnapshot()
+  mainForm = nil
   closeSession()
   action = caFree
 
@@ -207,14 +250,12 @@ proc TbSnapshotClick(self: DecoMainForm, sender: Control) =
   if not sessionConnected():
     discard messageDlg("Connect first.", mtInformation, {mbOK})
     return
-  # one login, ~73 reads, ~25 s: the transport is synchronous, so the UI is
-  # busy for the sweep (worker-thread snapshot is a TODO, see coordination.md)
-  self.setStatus("Sweeping all domains over one login (~25 s) ...")
-  let snap = decoClient.snapshotList()
-  var ok = 0
-  for entry in snap:
-    if not entry[1].hasKey("__error__"): inc ok
-  self.setStatus("Snapshot: " & $ok & "/" & $snap.len & " domains read OK")
+  # the sweep (~73 reads over one login, ~25 s on a real Deco) runs on a
+  # worker thread; `snapshotDelivered` renders the summary on the UI thread
+  if not startSnapshot(snapshotDelivered):
+    self.setStatus("A snapshot is already running — please wait")
+    return
+  self.setStatus("Sweeping " & $ReadOps.len & " domains over one login in the background ...")
 
 proc TbWriteClick(self: DecoMainForm, sender: Control) =
   if not sessionConnected():

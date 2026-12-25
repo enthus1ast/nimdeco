@@ -18,8 +18,12 @@ policy — the UI never pretends a write happened.
   first array-of-objects field becomes rows) and the raw JSON response below.
   Base64 nicknames (`name`, `custom_nickname`, …) are decoded for display;
   domains the unit does not support (`__error__`) render as a message.
-- **Snapshot**: read every domain over one login and count the results
-  (nimdeco's `snapshotList`; ~25 s, the UI is busy for the sweep).
+- **Snapshot**: read every domain over one login (~25 s on a real Deco). The
+  sweep runs on a **worker thread** (`snapshot_worker.nim`), so the window
+  keeps repainting; the summary (one row per domain: category, status, size)
+  arrives on the UI thread through nimvcl's `runOnUi`. While a sweep is in
+  flight the connection belongs to the worker: a domain click is remembered
+  and loaded when the sweep finishes.
 - **Write... dialog**: the 45 write operations (metadata generated from
   pydeco's `opcodes.py`) with pydeco's guards — confirmation required, and
   opcodes never seen in a capture need the extra "allow unconfirmed". The
@@ -39,6 +43,7 @@ policy — the UI never pretends a write happened.
 | `unit2.nif` / `unit2.nim` | the guarded write dialog |
 | `unit3.nif` / `unit3.nim` | the raw opcode dialog |
 | `deco_session.nim` | the live session seam (`connectSession` / `closeSession` / `requireClient`) |
+| `snapshot_worker.nim` | the full-domain sweep on a worker thread, delivered back via `runOnUi` |
 | `writes.nim` | the write path: pydeco's guards, then the policy refusal |
 | `decomock_opcodes.nim` | WRITE/PUSH metadata + `nameByCode`, **generated** from pydeco's `opcodes.py` |
 | `tools/gen_opcodes.py` | the generator: `python3 tools/gen_opcodes.py <pydeco>/src/pydeco/opcodes.py > decomock_opcodes.nim` |
@@ -59,15 +64,16 @@ Headless checks (no display needed):
 
 ```sh
 nim c --outdir:build deco_control.nim
-./build/deco_control --smoke       # show, paint one frame, exit
-./build/deco_control --selftest    # live: connect + read system_info, exit 0
+./build/deco_control --smoke            # show, paint one frame, exit
+./build/deco_control --selftest         # live: connect + read system_info, exit 0
+./build/deco_control --selftest-snapshot  # live: worker-thread sweep, print summary
 NIMVCL_SCREENSHOT=/tmp/deco.png ./build/deco_control
 NIMVCL_SCREENSHOT=/tmp/write.png NIMVCL_SHOTFORM=write ./build/deco_control
 NIMVCL_SCREENSHOT=/tmp/raw.png NIMVCL_SHOTFORM=raw ./build/deco_control
+NIMVCL_SCREENSHOT=/tmp/snap.png NIMVCL_SHOTFORM=snap ./build/deco_control
 ```
 
 ## TODO
 
-- Worker-thread snapshot so the ~25 s sweep does not block the UI loop.
 - Live summary header from `system_info` + `device_list`.
 - Switch the write dialog's metadata to nimdeco's `WriteSpec` when it lands.

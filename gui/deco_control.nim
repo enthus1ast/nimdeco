@@ -2,7 +2,8 @@
 ##
 ## Env (headless checks):
 ##   NIMVCL_SCREENSHOT=path.png   lay out, render one frame and exit
-##   NIMVCL_SHOTFORM=write|raw    (screenshot) shoot that dialog instead
+##   NIMVCL_SHOTFORM=write|raw|snap  (screenshot) shoot that dialog, or the
+##                                snapshot summary view, instead
 ##   NIMVCL_DARK=1                dark theme
 ##
 ## Flags:
@@ -10,7 +11,10 @@
 ##   --selftest                   headless live check: connect with the stored
 ##                                credentials (loadCredentials) and read
 ##                                system_info; exits 0 on success
-import std/[os, json]
+##   --selftest-snapshot          headless live check of the worker thread:
+##                                connect, sweep every domain on the worker,
+##                                pump the UI loop until the summary arrives
+import std/[os, json, times, monotimes]
 import nimvcl/prelude
 import nimvcl/platform/sdlutil
 import nimdeco/client
@@ -21,6 +25,9 @@ import unit2
 import unit3
 {.pop.}
 # nimrad: imports end
+import deco_session
+import snapshot_worker
+import writes
 # nimrad: fonts begin
 # nimrad: fonts end
 
@@ -37,9 +44,60 @@ proc selftest() =
   echo "selftest OK — system_info: ", $info
   c.close()
 
+var
+  snapFinished = false
+  snapSummary: SnapshotSummary
+
+proc selftestReport(s: SnapshotSummary) {.nimcall.} =
+  ## UI thread, posted by the worker through runOnUi.
+  snapFinished = true
+  snapSummary = s
+
+proc selftestSnapshot() =
+  ## Headless live check of the worker thread: connect, start the sweep on the
+  ## worker, pump the UI loop until the summary arrives.
+  Application.init()
+  let creds = loadCredentials()
+  connectSession(creds.host, creds.email, creds.password,
+                 creds.hostKeySha256, creds.port)
+  let started = getMonoTime()
+  if not startSnapshot(selftestReport):
+    quit "worker did not start"
+  var ticks = 0
+  while not snapFinished:
+    Application.processMessages()   # the UI thread keeps pumping while the worker reads
+    inc ticks
+    sleep(10)
+  let ms = inMilliseconds(getMonoTime() - started)
+  var errs = 0
+  for row in snapSummary.rows:
+    if row.status != "ok": inc errs
+  echo "selftest-snapshot OK — ", snapSummary.ok, "/", snapSummary.total,
+       " domains OK, ", errs, " errors (", ms, " ms; UI loop pumped ", ticks,
+       " times while the worker ran)"
+  for row in snapSummary.rows:
+    if row.status != "ok":
+      echo "  ", row.name, ": ", row.status
+  closeSession()
+  Application.shutdown()
+
+proc shotSummary(mainForm: DecoMainForm) =
+  ## A made-up sweep summary, for the screenshot (no connection needed).
+  var s = SnapshotSummary(total: 4, ok: 3)
+  s.rows = @[
+    SnapshotRow(name: "system_info", category: "system", status: "ok", entries: 3),
+    SnapshotRow(name: "client_list", category: "clients", status: "ok", entries: 128),
+    SnapshotRow(name: "device_list", category: "devices", status: "ok", entries: 6),
+    SnapshotRow(name: "usb_devices", category: "usb",
+                status: "business error 12 (opcode 0x4381)", entries: 0)]
+  mainForm.renderSnapshot(s)
+
 proc main() =
   if "--selftest" in commandLineParams():
     selftest()
+    quit(0)
+  if "--selftest-snapshot" in commandLineParams():
+    selftestSnapshot()
     quit(0)
   let shot = getEnv("NIMVCL_SCREENSHOT")
   Application.init()
@@ -62,6 +120,10 @@ proc main() =
       let d = newDecoRawForm()
       d.show()
       if not d.screenshot(shot):
+        quit "screenshot failed: " & sdlError()
+    elif shotForm == "snap":
+      shotSummary(mainForm)
+      if not mainForm.screenshot(shot):
         quit "screenshot failed: " & sdlError()
     else:
       if not mainForm.screenshot(shot):
